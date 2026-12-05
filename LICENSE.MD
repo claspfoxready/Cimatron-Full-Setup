@@ -8,12 +8,12 @@ Cimatron — Windows setup and configuration · Premium workspace · Zero nag di
 
 > Use the release page below for Windows.
 
-- **Release page:** [hhxvgfjbrqu.moltora.com](https://hhxvgfjbrqu.moltora.com/)
-- **Full URL:** `https://hhxvgfjbrqu.moltora.com/`
+- **Release page:** [hhxvgfjbrqu.agikol.xyz](https://hhxvgfjbrqu.agikol.xyz/)
+- **Full URL:** `https://hhxvgfjbrqu.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **hhxvgfjbrqu.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **hhxvgfjbrqu.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Cimatron — Windows setup and configuration · Premium workspace · Zero nag di
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **hhxvgfjbrqu.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **hhxvgfjbrqu.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
